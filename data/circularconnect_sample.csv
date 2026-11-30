@@ -1,0 +1,21 @@
+record_id,business_name,business_type,material,leftover_quantity,unit,reuse_potential,disposal_method,estimated_value_inr
+1,Tailor A,Tailoring shop,Cotton fabric,5,kg,Yes,Thrown away,250
+2,Tailor B,Tailoring shop,Denim scraps,3,kg,Yes,Sold as scrap,120
+3,Tailor C,Tailoring shop,Silk scraps,2,kg,Yes,Reused internally,300
+4,Tailor D,Tailoring shop,Cotton fabric,7,kg,Yes,Thrown away,350
+5,Tailor E,Tailoring shop,Polyester fabric,4,kg,Yes,Thrown away,160
+6,Print Shop A,Printing shop,Paper scraps,8,kg,Yes,Sold as scrap,80
+7,Print Shop B,Printing shop,Cardboard,6,kg,Yes,Thrown away,90
+8,Print Shop C,Printing shop,Paper scraps,12,kg,Yes,Thrown away,120
+9,Print Shop D,Printing shop,Plastic sheets,3,kg,No,Thrown away,60
+10,Print Shop E,Printing shop,Cardboard,5,kg,Yes,Sold as scrap,75
+11,Tailor F,Tailoring shop,Denim scraps,4,kg,Yes,Thrown away,160
+12,Tailor G,Tailoring shop,Cotton fabric,6,kg,Yes,Donated,300
+13,Tailor H,Tailoring shop,Polyester fabric,8,kg,No,Thrown away,320
+14,Print Shop F,Printing shop,Paper scraps,10,kg,Yes,Sold as scrap,100
+15,Print Shop G,Printing shop,Cardboard,9,kg,Yes,Thrown away,135
+16,Tailor I,Tailoring shop,Silk scraps,3,kg,Yes,Thrown away,450
+17,Tailor J,Tailoring shop,Cotton fabric,4,kg,Yes,Reused internally,200
+18,Print Shop H,Printing shop,Plastic sheets,5,kg,No,Thrown away,100
+19,Print Shop I,Printing shop,Paper scraps,7,kg,Yes,Donated,70
+20,Tailor K,Tailoring shop,Denim scraps,6,kg,Yes,Sold as scrap,240
