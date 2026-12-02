@@ -30,25 +30,32 @@ CircularConnect is designed as a modular **five-stage data pipeline**, where raw
 
 ```text
 ┌─────────────────────────┐
-│    1. Raw CSV Data      │  data/circularconnect_sample.csv (20 business records, 117 kg)
+│    1. Raw CSV Data      │
+│  20 records, 117 kg     │
 └────────────┬────────────┘
-             │  pandas.read_csv()
+             │ pandas.read_csv()
              ▼
 ┌─────────────────────────┐
-│  2. Python ETL & QA     │  create_database.py & analysis.py (Trimming, Null/Duplicate checks)
+│  2. Python ETL & QA     │
+│  Cleaning and Validation│
 └────────────┬────────────┘
-             │  sqlite3 connection & to_sql()
+             │ SQLite connection
              ▼
 ┌─────────────────────────┐
-│   3. SQLite Database    │  circularconnect.db (business_waste + material_demand tables)
+│   3. SQLite Database    │
+│ business_waste          │
+│ material_demand         │
 └────────────┬────────────┘
-             │  SQL Queries (GROUP BY, INNER JOIN, CASE)
+             │ SQL Queries
              ▼
 ┌─────────────────────────┐
-│ 4. SQL Matching Engine  │  queries.sql & run_queries.py (Full vs. Partial match tagging)
+│ 4. SQL Matching Engine  │
+│ JOIN, GROUP BY, CASE    │
+│ Full/Partial Matching   │
 └────────────┬────────────┘
-             │  Exported Aggregations & Database Views
+             │ Analysis Results
              ▼
 ┌─────────────────────────┐
-│ 5. Matplotlib & Tableau │  material_analysis.png & CircularConnect.twbx (Visual Dashboard)
+│ 5. Data Visualization   │
+│ Matplotlib & Tableau    │
 └─────────────────────────┘
